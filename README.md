@@ -113,7 +113,7 @@
 
 | 内容 | 地址 |
 | :--- | :--- |
-| 模块 APK（公开版 v5.2.24-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| 模块 APK（公开版 v5.3.0-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 | 中国移动 11.9.1 客户端 | [下载安装包](https://github.com/fuoins/cmcc-hook/releases/download/v3.98/com.greenpoint.android.mc10086.activity_11.9.1_119101.apk) |
 
 升级前请看 [快速开始](#快速开始) 里的包名提醒。本仓库只提供构建产物与说明，源码与构建配置不在本仓库。
