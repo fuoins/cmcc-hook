@@ -1,6 +1,6 @@
 {
-  "versionCode": 644,
-  "versionName": "5.2.24-open",
-  "note": "福利页卡片瘦身去重、状态完整显示；年终狂欢季(辽宁)默认关闭；新增常见问题弹窗(含前台小窗配图)；QQ群需root+LSPosed双激活；模块状态root独立成行；公开版已剔除抢兑功能",
+  "versionCode": 645,
+  "versionName": "5.2.25-open",
+  "note": "更新检查源统一到自有Pages域名(fuoins.github.io，与zy520同源)，修复更新清单同步；福利页卡片瘦身去重、状态完整显示；年终狂欢季(辽宁)默认关闭；新增常见问题弹窗(含前台小窗配图)；QQ群需root+LSPosed双激活；模块状态root独立成行；公开版已剔除抢兑功能",
   "url": "https://github.com/fuoins/cmcc-hook/releases/latest"
 }
