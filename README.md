@@ -29,7 +29,7 @@
 
 > [!IMPORTANT]
 > 适用环境：**Android 8.1+**、已激活 LSPosed（或兼容框架）、中国移动 App **11.9.1**。模块本身**不需要 root**。
-> 当前模块包名 `com.cmcchook`，与早期版本**不是同一个应用、无法覆盖安装**：先卸载旧版再装，并在 LSPosed 里重新启用、重新勾选作用域。
+> 当前模块包名 `io.github.fuoins.cmcchook`，与早期版本**不是同一个应用、无法覆盖安装**：先卸载旧版再装，并在 LSPosed 里重新启用、重新勾选作用域。
 
 1. 从 [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) 下载最新版 APK 安装。
 2. LSPosed 管理器 → 模块 → 启用「移动签到助手」，作用域**只勾选「中国移动」**（不需要勾「电话服务」）。
@@ -61,7 +61,6 @@
 - 单个活动点「执行任务」，或首页「立即全部跑一次」串行跑完；同一活动当天成功过就跳过。
 - 只认服务端真实回执，遇到风控或页面数据没就绪会如实写「未确认」，不消耗当天机会。
 - 跑完只关掉模块自己打开的那个页面，你手动开的页面一律不动。
-- 抢券有专门板块：周三 88 元话费券（每周三 08:00）、12 点话费券（每天 12:00）。提前进去会在页面等到开抢，过点进去就直接试；这两项**不参与「一键全做」**。
 
 **流量**
 
@@ -114,7 +113,7 @@
 
 | 内容 | 地址 |
 | :--- | :--- |
-| 模块 APK（最新版） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| 模块 APK（公开版 v5.2.24-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 | 中国移动 11.9.1 客户端 | [下载安装包](https://github.com/fuoins/cmcc-hook/releases/download/v3.98/com.greenpoint.android.mc10086.activity_11.9.1_119101.apk) |
 
 升级前请看 [快速开始](#快速开始) 里的包名提醒。本仓库只提供构建产物与说明，源码与构建配置不在本仓库。
