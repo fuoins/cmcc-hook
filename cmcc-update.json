@@ -1,6 +1,6 @@
 {
-  "versionCode": 645,
-  "versionName": "5.2.25-open",
-  "note": "优化项目,更新api",
+  "versionCode": 646,
+  "versionName": "5.3.0-open",
+  "note": "优化未启动直接执行",
   "url": "https://github.com/fuoins/cmcc-hook/releases/latest"
 }
