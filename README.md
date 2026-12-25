@@ -28,12 +28,12 @@
 ## 快速开始
 
 > [!IMPORTANT]
-> 适用环境：**Android 8.1+**、已激活 LSPosed（或兼容框架）、中国移动 App **11.9.1**。模块本身**不需要 root**。
-> 当前模块包名 `io.github.fuoins.cmcchook`，与早期版本**不是同一个应用、无法覆盖安装**：先卸载旧版再装，并在 LSPosed 里重新启用、重新勾选作用域。
+> 适用环境：**Android 8.1+**、已激活 LSPosed（或兼容框架）、中国移动 App **最新版**（12.5.9）。模块本身**不需要 root**。
 
-1. 从 [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) 下载最新版 APK 安装。
-2. LSPosed 管理器 → 模块 → 启用「移动签到助手」，作用域**只勾选「中国移动」**（不需要勾「电话服务」）。
-3. 强制停止中国移动 App（或重启手机）→ 打开一次 → 回到模块首页，看到「运行中」和「最近心跳」即注入成功。
+1. 从 [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) 下载最新版 APK 和 `cmcc-zygisk-companion-*.zip`。
+2. 刷入 Zygisk 伴随模块：Magisk / KernelSU → 模块 → 从本地安装 → 选 `cmcc-zygisk-companion-*.zip`，刷完重启手机（APK 和这个 zip **两个都要装**）。
+3. LSPosed 管理器 → 模块 → 启用「移动签到助手」，作用域**只勾选「中国移动」**（不需要勾「电话服务」）。
+4. 强制停止中国移动 App（或重启手机）→ 打开一次 → 回到模块首页，看到「运行中」和「最近心跳」即注入成功。
 
 ## 界面
 
@@ -113,10 +113,10 @@
 
 | 内容 | 地址 |
 | :--- | :--- |
-| 模块 APK（公开版 v5.3.0-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
-| 中国移动 11.9.1 客户端 | [下载安装包](https://github.com/fuoins/cmcc-hook/releases/download/v3.98/com.greenpoint.android.mc10086.activity_11.9.1_119101.apk) |
+| 模块 APK（公开版 v5.6.0-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| Zygisk 伴随模块（v1.6 zip，要刷入） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 
-升级前请看 [快速开始](#快速开始) 里的包名提醒。本仓库只提供构建产物与说明，源码与构建配置不在本仓库。
+升级前请看 [快速开始](#快速开始)。本仓库只提供构建产物与说明，源码与构建配置不在本仓库。
 
 ## 免责声明
 
