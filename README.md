@@ -113,7 +113,7 @@
 
 | 内容 | 地址 |
 | :--- | :--- |
-| 模块 APK（公开版 v5.6.0-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| 模块 APK（公开版 v5.6.15-open） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 | Zygisk 伴随模块（v1.6 zip，要刷入） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 
 升级前请看 [快速开始](#快速开始)。本仓库只提供构建产物与说明，源码与构建配置不在本仓库。
